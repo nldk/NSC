@@ -1,0 +1,16 @@
+# Build directories (CLion's cmake-build-*, and plain build/ dirs)
+cmake-build-*/
+build/
+out/
+
+# CLion / JetBrains IDE settings
+.idea/
+
+# The scene NSC saves on exit. It changes on every run and holds this machine's absolute asset path.
+assets/scene.nsc
+
+# Editors and OS
+.vscode/
+*.swp
+*~
+.DS_Store
