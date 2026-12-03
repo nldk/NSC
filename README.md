@@ -5,6 +5,11 @@ A small 3D scene editor built on the [NRE](https://github.com/nldk/NRE) Vulkan r
 rotate and scale them with [ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo) gizmos. Scenes are saved as JSON
 `.nsc` files.
 
+## How this was made
+
+I started NSC and wrote the basics myself. Most of the UI, finishing scene saving, the file dialogs and this README
+were done with AI (Claude Code).
+
 ## Features
 
 - **Create scene** screen at startup and on **File > New**: choose the assets folder for a new scene (type a path or
